@@ -1,38 +1,38 @@
 {
- "runAt": "2026-12-13T23:05:57Z",
+ "runAt": "2026-12-15T04:00:31Z",
  "sources": {
   "raw_fc_dynasty": {
    "ok": true,
-   "count": 397,
+   "count": 398,
    "short": false,
    "minimum": 380
   },
   "raw_fc_redraft": {
    "ok": true,
-   "count": 191,
+   "count": 193,
    "short": false,
    "minimum": 150
   },
   "raw_ktc": {
    "ok": false,
-   "error": "no player list on KTC page: HTTP 200, 356409 bytes, title='Dynasty Rankings - KeepTradeCut', mentions playersArray=True cloudflare; context: \" '2612132300-e03f90b9c635cf48';\\n    var playersArray = [];\\n    var ktcPoolReady = ktcFetchPlayerPool('dynasty', playersVersion,\\n        typeof filteredPlayersIds !== 'undefined' ? filteredPlayersIds :\"; ': null)\\n        .then(function (pool) { playersArray = pool; });\\n</script>\\n\\n<script>\\n    var historiesVersion = \\'261213-7e202b780c9cab69\\';\\n</script>\\n\\n<main\\n    class=\"rankings-page  dashboard-page ale'",
+   "error": "no player list on KTC page: HTTP 200, 349153 bytes, title='Dynasty Rankings - KeepTradeCut', mentions playersArray=True cloudflare; context: \" '2612150400-9921388272883e75';\\n    var playersArray = [];\\n    var ktcPoolReady = ktcFetchPlayerPool('dynasty', playersVersion,\\n        typeof filteredPlayersIds !== 'undefined' ? filteredPlayersIds :\"; ': null)\\n        .then(function (pool) { playersArray = pool; });\\n</script>\\n\\n<script>\\n    var historiesVersion = \\'261214-06b1e3d80b380b7c\\';\\n</script>\\n\\n<main\\n    class=\"rankings-page  dashboard-page ale'",
    "previousAsOf": "2026-11-23T08:59:02Z"
   },
   "raw_sleeper_season": {
    "ok": true,
-   "count": 632,
+   "count": 639,
    "short": false,
    "minimum": 400
   },
   "raw_espn_ros": {
    "ok": true,
-   "count": 977,
+   "count": 979,
    "short": false,
    "minimum": 400
   },
   "raw_fp_flex": {
    "ok": true,
-   "count": 294,
+   "count": 292,
    "short": false,
    "minimum": 200
   }
